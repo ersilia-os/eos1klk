@@ -45,7 +45,7 @@ DockerHub: https://hub.docker.com/r/ersiliaos/eos1klk
 Docker Architecture:
   - AMD64
   - ARM64
-Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos1klk_v2.sif
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos1klk_v3.sif
 Model Size: 350.0
 Environment Size: 1224.0
 Image Size: 559.05
