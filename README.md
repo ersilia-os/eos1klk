@@ -3,7 +3,7 @@
 Positions a compound against the Ersilia Reference Library of 1.3 million molecules, returning coordinates from four complementary projections, PCA, UMAP, t-SNE and TMAP. PCA is applied directly to standardised RDKit descriptors, while UMAP and t-SNE coordinates come from XGBoost surrogates trained on 2048-bit ECFP4 fingerprints and the TMAP position is taken from the most similar reference molecule, since none of those three has an exact out-of-sample transform. Coordinates are meaningful only relative to this fixed reference.
 
 This model was incorporated on 2026-03-10.
-Last packaged on 2026-09-25.
+Last packaged on 2026-11-30.
 
 ## Information
 ### Identifiers
@@ -50,12 +50,12 @@ Below are the **Output Columns** of the model:
 ### Resource Consumption
 - **Model Size (Mb):** `350`
 - **Environment Size (Mb):** `1224`
-- **Image Size (Mb):** `3010.29`
+- **Image Size (Mb):** `559.05`
 
 **Computational Performance (seconds):**
-- 10 inputs: `34.47`
-- 100 inputs: `33.89`
-- 10000 inputs: `759.53`
+- 10 inputs: `32.74`
+- 100 inputs: `24.38`
+- 10000 inputs: `394.29`
 
 ### References
 - **Source Code**: [https://github.com/ersilia-os/lazy-chemvis](https://github.com/ersilia-os/lazy-chemvis)
