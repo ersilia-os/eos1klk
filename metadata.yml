@@ -39,13 +39,13 @@ License: GPL-3.0-or-later
 Contributor: Marina18
 Incorporation Date: '2026-03-10'
 Last Packaging Date: '2026-11-30'
-Release: v3.0.0
+Release: v1.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos1klk.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos1klk
 Docker Architecture:
   - AMD64
   - ARM64
-Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos1klk_v3.sif
+Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos1klk_v1.sif
 Model Size: 350.0
 Environment Size: 1224.0
 Image Size: 559.05
