@@ -1,0 +1,40 @@
+{
+  "eos_id": "eos1klk",
+  "slug": "lazychemvis-reference-library",
+  "task": "Representation",
+  "subtask": "Projection",
+  "status": "extracted",
+  "caveat": "The maps were fitted on 1,355,160 rows. The stored file has 1,355,109, because 51 repeated molecules were removed from the library later; no molecule is missing.",
+  "licence_note": "The library mixes ChEMBL 36, ChEBI, the Broad Repurposing Hub, DrugBank and a supplier set that could not be identified. The licence covers only the identified parts; DrugBank's terms are non-commercial.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "full",
+  "data_match": "close",
+  "libraries": [
+    {
+      "name": "ersilia-reference-library-v0",
+      "status": "stored",
+      "dataset_role": "reference-set",
+      "dataset": "Ersilia Reference Library v0: ChEMBL 36 selection, ChEBI, an antibacterial supplier set, Broad Drug Repurposing Hub and DrugBank",
+      "file": "data/reference_library.csv",
+      "n_rows": 1355109,
+      "label_type": "none",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/ersilia-model-hub-maintained-inputs/blob/a4ee3d42366696c27c86190c20effe21cd3a7939/inputs/reference_library_smiles.csv",
+      "data_license": "CC-BY-SA-3.0 AND CC-BY-NC-4.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "reason": "The PCA, UMAP, t-SNE and TMAP maps were fitted on this library.",
+      "evidence": "Stored file compared with the source: same molecules, same order. src/default.py in ersilia-os/lazy-chemvis-paper gives 1,355,160 for the fitted set; scripts/00_build_reference_library.py lists the sources. The version of 15 May 2026 before the clean-up (commit 3a69240e) has 1,355,160 rows; removing its repeats gives the stored file exactly (checked 2026-12-24).",
+      "confidence": "medium",
+      "note": "The DrugBank licence was read at https://go.drugbank.com/releases/latest#open-data."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
